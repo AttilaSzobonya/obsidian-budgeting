@@ -17,12 +17,13 @@ All calculations run directly within your Obsidian vault using JavaScript, provi
 This project requires **Obsidian** with the following:
 
 ### Required Plugins
-- **Dataviewjs Plugin** — Enables dynamic data processing and rendering within your notes
+- **Dataview Plugin** — Enables dynamic data processing and rendering within your notes
   - Install from Community Plugins: Search for "Dataview"
 
 ### Required Settings
-- **Inline JavaScript enabled** in Obsidian settings
-  - Go to `Settings > Community Plugins > Dataview > Toggle Inline JavaScript`
+- **Enable JavaScript queries** in Dataview settings
+- **Enable inline JavaScript queries** in Dataview settings
+   - Go to `Settings > Community Plugins > Dataview`
 
 ## File Structure
 
@@ -111,7 +112,8 @@ All processing happens within Obsidian—no external services are required.
 3. **Enable Inline JavaScript**:
    - Open Obsidian Settings
    - Go to `Community Plugins > Dataview`
-   - Toggle `Inline JavaScript` ON
+   - Toggle `Enable JavaScript queries` ON
+   - Toggle `Enable inline JavaScript queries` ON
 4. **Open `Budgeting.md` or `Savings.md`** to see the system in action
 5. **Edit the YAML frontmatter** with your personal financial data
 
